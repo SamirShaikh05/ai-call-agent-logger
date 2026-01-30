@@ -132,7 +132,7 @@ Alerts
 ##  High-Level Architecture
 
 <p align="center">
-  <img src="proof/high-level architecture diagram.png" alt="High-Level Architecture Diagram" width="250"/>
+  <img src="proof/high-level architecture diagram.png" alt="High-Level Architecture Diagram" width="750"/>
 </p>
 
 The diagram highlights the retry layer and circuit breaker as protective boundaries between the call processor and external services, ensuring failures never cascade.
